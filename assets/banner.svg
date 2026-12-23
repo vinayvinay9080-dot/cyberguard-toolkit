@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="CyberGuard Toolkit">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="0.55" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1f1603"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a00"/>
+      <stop offset="0.4" stop-color="#ffd700"/>
+      <stop offset="0.6" stop-color="#fff3b0"/>
+      <stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect x="16" y="16" width="1168" height="288" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <rect x="28" y="28" width="1144" height="264" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.5"/>
+  <path d="M600 42 L652 62 V104 C652 138 630 158 600 172 C570 158 548 138 548 104 V62 Z" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M576 104 L594 122 L628 84" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="232" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" letter-spacing="8" fill="url(#gold)">CYBERGUARD TOOLKIT</text>
+  <text x="600" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="3" fill="#f5f5f5">PASSWORD SAFETY  •  PHISHING URL CHECKER  •  HASH TOOLS</text>
+</svg>
